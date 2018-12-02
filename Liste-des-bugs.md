@@ -1,0 +1,1 @@
+[Liste des bugs](https://github.com/Pseudonyme7/QuantumGateV2/issues)
