@@ -6,3 +6,4 @@
 6. [Conventions de nommage et commentaires](https://github.com/Pseudonyme7/QuantumGateV2/wiki/Convention-de-nommage-et-commentaires)
 7. [Liste des bugs](https://github.com/Pseudonyme7/QuantumGateV2/issues)
 8. [Amélioration possibles](https://github.com/Pseudonyme7/QuantumGateV2/wiki/Am%C3%A9liorations-possibles)
+8. [Nous contacter](https://github.com/Pseudonyme7/QuantumGateV2/wiki/Nous-contacter)
