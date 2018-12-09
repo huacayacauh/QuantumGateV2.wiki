@@ -3,7 +3,7 @@ Pour pouvoir disposer du projet en local, il y a plusieurs manières de procéde
 Voici un bon résumé des commandes git qui seront à utiliser http://rogerdudler.github.io/git-guide/index.fr.html
 
 La commande "git clone https://github.com/flanjersi/QForQuantumTER.git" permet d'avoir la première version du projet. 
-La commande "git clone https://github.com/Pseudonyme7/QuantumGateV2.git" permet d'avoir la première version du projet. 
+La commande "git clone https://github.com/Pseudonyme7/QuantumGateV2.git" permet d'avoir la dernière version du projet. 
 Il est aussi possible de télécharger le projet directement via le github en cliquant sur le bouton Download ZIP. 
 
 L'application Github Desktop disponible au lien suivant https://desktop.github.com/ elle permet d'avoir une meilleure visibilité sur le versioning. Github Desktop facilite la gestion du projet étant donné qu'il n'existe pas encore de version de Unity officielle sous Linux.
