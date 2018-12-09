@@ -44,3 +44,4 @@ Synchroniser les données du jeu avec le compte google du Play Store permettant 
 
 # Effets
 Ajouter des “feedback” (son, vibreur) permettant une meilleure immersion.
+
