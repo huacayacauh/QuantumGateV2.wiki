@@ -8,7 +8,7 @@ Cette architecture, une fois adapter à notre jeu ressemble à ceci :
 * Une classe GameState (Editor dans ce projet) qui va garder en mémoire l’état d’un niveau qui est en train d’être joué, c’est à dire, les propriétés qui change au cours d’un niveau comme l’état de la grille de jeu.
 Pour plus d’information sur le GameMode et le GameState d’Unreal Engine 4, voir https://docs.unrealengine.com/en-US/Gameplay/Framework/GameMode
 
-# Gestion des actions utilisateurs
+# Gestion des actions utilisateur
 Afin de pouvoir gérer correctement les actions réalisables par l’utilisateur dans l’éditeur de circuit nous avons décidé d'utiliser le patron de conception “State”. En premier lieu celui-ci à été conçu pour gérer les événements avec des interfaces contextuelles, soit plus adapté pour une version ordinateur. Cette version contextuelle peut être utilisé pour debug facilement sur PC.
 
 Une deuxième version, mieux adapté à l’ergonomie attendue sur smartphone, a été créée.
